@@ -70,7 +70,7 @@ Savskih 50 je prireditev, ki združuje vse kolesarje in raste iz leta v leto. Ne
 
 - [:material-bike-fast: GPX 2025](https://www.komoot.com/tour/2721541913)&emsp;[:material-newspaper: Reportaža 2025](https://www.mtb.si/reportaze/savskih-50-tri-ure-kasneje/)
 
-- [:material-bike-fast: GPX 2026](https://www.komoot.com/tour/3429756796)&emsp;[:material-newspaper: Reportaža 2025](https://www.mtb.si/reportaze/savskih-50-26-tudi-pod-mavricami-gre/)  
+- [:material-bike-fast: GPX 2026](https://www.komoot.com/tour/3429756796)&emsp;[:material-newspaper: Reportaža 2026](https://www.mtb.si/reportaze/savskih-50-26-tudi-pod-mavricami-gre/)  
 
 ## Epic Rides
 
