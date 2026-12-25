@@ -22,7 +22,7 @@
   {% if page.next_page %}
     <link rel="next" href="{{ page.next_page.url | url }}">
   {% endif %}
-  <meta name="generator" content="mkdocs-{{ mkdocs_version }}, mkdocs-material-{{ theme.version }}">
+  <meta name="generator" content="mkdocs-{{ mkdocs_version }}">
 {% endblock %}
 
 {% block extrahead %}
@@ -31,6 +31,6 @@
   <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
   <meta name="apple-mobile-web-app-title" content="Jaka Ferjan" />
-  <link rel="manifest" href="site.webmanifest" />
+  <link rel="manifest" href="/site.webmanifest" />
   {{ super() }}
 {% endblock %}
