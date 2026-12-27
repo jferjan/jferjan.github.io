@@ -8,8 +8,8 @@ tags:
 Ja vem, naslov je clickbait, danes ni nič brezplačno. Pa vseeno, tale recept za spletno mesto se precej približa temu. Vse kar moraš investirati je nekaj časa, ki pa si ga lahko bistveno skrajšaš z napotki v tem zapisu. V kolikor želiš spletno mesto gostovati na lastni domeni je strošek še registracija in gostovanje domene, če pa ti ustreza gostovanje na naslovu **username.github.io** pa tudi ta strošek odpade. 
 
 ## Uporabljena tehnologija
-- GitHub Pages - Zastonj spletno gostovanje enga statičnega spletnega mesta. Možnost gostovanja na lastni domeni. Brezplačen certifikat.
-- MKDocs material - Generator statičnega spletnega mesta z dodano meterial design predlogo
+- GitHub Pages - Zastonj spletno gostovanje enega statičnega spletnega mesta. Možnost gostovanja na lastni domeni. Brezplačen certifikat.
+- MKDocs material - Generator statičnega spletnega mesta z dodano material design predlogo
 - Docker - Okolje za delo z vsebniki.
 
 ## Namen/Motivacija
@@ -54,24 +54,9 @@ Naredi repozitorij z imenom **jferjan.github.io.** GitHub bo vsebino tega objavi
     git clone https://github.com/jferjan/jferjan.github.io.git
     cd jferjan.github.io
 
-### Naredi docker image
-~\GitHub\jferjan.github.io main ❯
-    
-    docker build -t jferjan/mkdocs-material:1 .
-      
-> Uspešnost izgradnje Docker slike preveriš z ukazom `~\GitHub\jferjan.github.io main ❯ docker images` 
->
-> V kolikor build ne uspe lahko pogledaš v build log.
->
-> `~\GitHub\jferjan.github.io main ❯ docker build --no-cache --progress=plain -t jferjan/mkdocs-material:1 . 2>&1 | tee build.log`
->
-> V Windows okolju lahko build poženeš tudi preko Ubuntu WSL.
->
-> `~\GitHub\jferjan.github.io main ❯ wsl`
->
-> `jferjan@Lenovo-T15-Jaka:/mnt/c/Users/jakaf/GitHub/jferjan.github.io$ ./build.sh`
->
-> `exit`
+### Docker slika
+
+Ker projekt uporablja samo vgrajene vtičnike Material for MkDocs, gradnja lastne Docker slike ni potrebna — lokalno uporabljamo kar uradno sliko `squidfunk/mkdocs-material` (določeno v `docker-compose.yml`).
 
 ### Zaženi MKDocs strežnik za ogled spletnega mesta
 ~\GitHub\jferjan.github.io main ❯
@@ -88,7 +73,7 @@ Strežnik lahko izklopiš z
 
 ### Posodobi vsebino in konfiguracijo spletnega mesta
 
-Hja, na tej toči si boš verjetno moral malo prebrati dokumentacijo MKDocs. Predvsem za lažje razumevanje osnov konfiguracije.
+Hja, na tej točki si boš verjetno moral malo prebrati dokumentacijo MKDocs. Predvsem za lažje razumevanje osnov konfiguracije.
 
 V osnovi je struktura MKDocs sila preprosta. Ena konfiguracijska datoteka **mkdocs.yml** in v MarkDown sintaksi napisane datoteke, ki jih doložiš v mapo **docs/**
 
@@ -101,7 +86,7 @@ V osnovi je struktura MKDocs sila preprosta. Ena konfiguracijska datoteka **mkdo
 ~\GitHub\jferjan.github.io main ❯
 
     git add --all
-    git commit -m "Dodane spremebe spletnega mesta"
+    git commit -m "Dodane spremembe spletnega mesta"
     git remote rm origin # Če bomo porivali kodo v drug repo kot jferjan.github.io
     git remote add origin URL_TO_GITHUB_REPO # Če bomo porivali kodo v drug repo kot jferjan.github.io
     git push -u origin main
@@ -111,7 +96,7 @@ V osnovi je struktura MKDocs sila preprosta. Ena konfiguracijska datoteka **mkdo
 
 ~\GitHub\jferjan.github.io main ❯
 
-    docker run --rm -it -v ${PWD}:/docs jferjan/mkdocs-material:1 gh-deploy
+    docker run --rm -it -v ${PWD}:/docs squidfunk/mkdocs-material gh-deploy
 
 > Vnesi uporabniško ime in žeton.
 
