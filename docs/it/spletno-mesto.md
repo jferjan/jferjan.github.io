@@ -140,6 +140,6 @@ Uspešnost izvajanja deploy procedur lahko preverimo v [Github actions konzoli](
 ### Spremeni nastavitve GitHub repozitorija jferjan.github.io, da bo Github pages uporabljal vsebino veje "gh-pages"
 
 Nastavitve najdeš znotraj repozitorija pod **Settings** => **Pages**  
-[github.com/jferjan/jferjan.github.io/settings/page](https://github.com/jferjan/jferjan.github.io/settings/pages)
+[github.com/jferjan/jferjan.github.io/settings/pages](https://github.com/jferjan/jferjan.github.io/settings/pages)
 
-Build an deployment branch nastaviš na **gh-pages**.
+Build and deployment branch nastaviš na **gh-pages**.
